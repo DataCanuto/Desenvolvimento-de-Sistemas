@@ -81,3 +81,10 @@ npm run dev
 ---
 
 [← Voltar ao repositório principal](../README.md)
+
+## Prototipagem de Projetos (`prototipagem-de-projetos/`)
+
+Relatório de Desenvolvimento do Protótipo do Flora Hub em formato de apresentação: abra
+[`prototipagem-de-projetos/index.html`](prototipagem-de-projetos/index.html) no navegador e use as
+setas do teclado ou os botões no canto da tela para passar os slides. As imagens ficam em `img/`.
+Os trechos destacados em amarelo ainda precisam ser preenchidos pela equipe.
