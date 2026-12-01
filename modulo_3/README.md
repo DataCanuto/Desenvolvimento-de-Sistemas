@@ -88,3 +88,4 @@ Relatório de Desenvolvimento do Protótipo do Flora Hub em formato de apresenta
 [`prototipagem-de-projetos/index.html`](prototipagem-de-projetos/index.html) no navegador e use as
 setas do teclado ou os botões no canto da tela para passar os slides. As imagens ficam em `img/`.
 Os trechos destacados em amarelo ainda precisam ser preenchidos pela equipe.
+O relatório para entrega está em `relatorio-prototipo-flora-hub.docx` (e `.pdf`), e o mapa da empatia em `mapa-da-empatia-flora-hub.docx`.
